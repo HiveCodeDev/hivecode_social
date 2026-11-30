@@ -433,10 +433,12 @@
     "time": "15:30",
     "theme": "Dezembro começa amanhã (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "17912041425329732",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-11-30-amanha/story.mp4",
-    "approved_at": "2026-11-23"
+    "approved_at": "2026-11-23",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4041903744957833130",
+    "published_at": "2026-11-30T15:28:53.963Z"
   },
   {
     "id": "story-2026-12-01-saiu",
