@@ -446,10 +446,12 @@
     "time": "15:30",
     "theme": "Abriu dezembro: 4 datas que contam (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18147657325609106",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-01-saiu/story.mp4",
-    "approved_at": "2026-11-23"
+    "approved_at": "2026-11-23",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4042628673722144736",
+    "published_at": "2026-12-01T15:29:04.882Z"
   },
   {
     "id": "story-advento-01",
