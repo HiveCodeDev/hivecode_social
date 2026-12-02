@@ -472,10 +472,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 2 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "17991380015935573",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-02/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4043414546682723561",
+    "published_at": "2026-12-02T17:30:35.262Z"
   },
   {
     "id": "story-2026-12-03-saiu",
