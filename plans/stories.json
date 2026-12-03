@@ -485,10 +485,12 @@
     "time": "15:30",
     "theme": "Saiu hoje: do esboço ao site (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "17924958279245576",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-03-saiu/story.mp4",
-    "approved_at": "2026-11-23"
+    "approved_at": "2026-11-23",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4044078665897037957",
+    "published_at": "2026-12-03T15:29:58.971Z"
   },
   {
     "id": "story-advento-03",
