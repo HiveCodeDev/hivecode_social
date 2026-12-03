@@ -498,10 +498,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 3 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18362171524222282",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-03/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4044137672868950488",
+    "published_at": "2026-12-03T17:27:18.839Z"
   },
   {
     "id": "story-2026-12-04-pergunta",
