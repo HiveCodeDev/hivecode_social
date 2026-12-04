@@ -511,10 +511,12 @@
     "time": "15:30",
     "theme": "O que oferecer a quem tem tudo? (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "17969131362227158",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-04-pergunta/story.mp4",
-    "approved_at": "2026-11-23"
+    "approved_at": "2026-11-23",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4044801504782721231",
+    "published_at": "2026-12-04T15:26:12.510Z"
   },
   {
     "id": "story-advento-04",
