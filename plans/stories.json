@@ -524,10 +524,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 4 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18136712981505321",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-04/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4044862332370131537",
+    "published_at": "2026-12-04T17:26:58.621Z"
   },
   {
     "id": "story-2026-12-05-saiu",
