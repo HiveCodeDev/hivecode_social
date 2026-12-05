@@ -537,10 +537,12 @@
     "time": "15:30",
     "theme": "Saiu hoje: vales-oferta no seu site (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18105657416391283",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-05-saiu/story.mp4",
-    "approved_at": "2026-11-23"
+    "approved_at": "2026-11-23",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4045526819534883296",
+    "published_at": "2026-12-05T15:27:12.853Z"
   },
   {
     "id": "story-advento-05",
