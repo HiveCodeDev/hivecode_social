@@ -550,10 +550,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 5 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18126609145983086",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-05/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4045587851238675417",
+    "published_at": "2026-12-05T17:28:28.085Z"
   },
   {
     "id": "story-2026-12-06-natal",
