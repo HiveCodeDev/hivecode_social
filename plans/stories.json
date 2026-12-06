@@ -563,10 +563,12 @@
     "time": "15:30",
     "theme": "Faltam 19 dias para o Natal (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18104483693428065",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-06-natal/story.mp4",
-    "approved_at": "2026-11-23"
+    "approved_at": "2026-11-23",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4046251509384077774",
+    "published_at": "2026-12-06T15:27:02.132Z"
   },
   {
     "id": "story-advento-06",
