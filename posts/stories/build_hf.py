@@ -280,27 +280,22 @@ tl.fromTo("#ok", { scale: 2.2, rotate: -20, opacity: 0 }, { scale: 1, rotate: -6
 tl.fromTo("#cn", { y: 0 }, { y: 10, duration: .06, yoyo: true, repeat: 3, immediateRender: false }, 2.35);""",
         hits=[("pop", .2)] + [("click", .3 + .15 * i) for i in range(12)] + [("thump", 2.35), ("pop", 3.8)]),
 
-    # 12/12 "saiu hoje": antes (paper notes) wipes into depois (the florist site).
+    # 12/12 "saiu hoje": a letter to Santa with four wishes ticking in.
     "2026-12-12-saiu": dict(
-        theme="natalverde", title=[("Antes e depois.", 160, {"depois."}, 0, BODY)],
+        theme="natalverde", title=[("Carta ao Pai Natal.", 140, {"Pai", "Natal."}, 0, BODY)],
         arrow=("Veja o reel no perfil", 3.8, "background:#E8B84A;color:#0F3A2C"),
-        css="""#ab{position:absolute;left:190px;top:940px;width:700px;height:560px;border-radius:36px;overflow:hidden;box-shadow:0 60px 120px -40px rgba(0,0,0,.6)}
-#ab>div{position:absolute;inset:0}
-#sd{background:#fff}#sd .h{padding:26px 32px;background:#0F3A2C;color:#fff;font-size:34px;font-weight:800}
-#sd .p{display:flex;gap:26px;align-items:center;margin:34px 32px;padding:24px;border-radius:24px;background:#f4f1e8;color:#0F3A2C;font-size:40px;font-weight:800}
-#sd .p i{font-style:normal;font-size:100px}#sd .p em{display:block;font-style:normal;color:#C41E3A}
-#pa{background:repeating-linear-gradient(#FBF6EA 0 58px,#e5dcc6 58px 60px);font-family:'Playfair Display',serif;font-style:italic;color:#3b3226;font-size:50px;line-height:60px;padding:110px 46px 0}
-#kn{position:absolute;top:940px;left:190px;width:8px;height:560px;margin-left:-4px;background:#E8B84A;z-index:3;box-shadow:0 0 30px rgba(232,184,74,.8)}""",
-        html='<div id="ab"><div id="sd"><div class="h">Flores da Ribeira</div><div class="p"><i>🌲</i><span>Coroa de Natal<em>35 €</em></span></div>'
-             '<div class="p"><i>💐</i><span>Arranjo de mesa<em>25 €</em></span></div></div>'
-             '<div id="pa">Sra. Rosa: coroa, sexta?<br>Arranjo mesa, 25 € ??<br><s>ligar ao Sr. Paulo</s></div></div><span id="kn"></span>',
-        js="""tl.fromTo("#ab", { scale: .6, opacity: 0 }, { scale: 1, opacity: 1, duration: .5, ease: "back.out(1.8)" }, .2);
-const W = { w: 100 };
-const paint = () => { document.querySelector("#pa").style.clipPath = `inset(0 ${100 - W.w}% 0 0)`;
-  const k = document.querySelector("#kn"); k.style.transform = `translateX(${7 * W.w}px)`; k.style.opacity = W.w > 1 && W.w < 99 ? 1 : 0; };
-tl.fromTo(W, { w: 100 }, { w: 0, duration: 1.4, ease: "power2.inOut", onUpdate: paint }, 1.0);
-tl.fromTo("#sd .p", { scale: .85 }, { scale: 1, duration: .35, stagger: .12, ease: "back.out(2.4)" }, 2.3);""",
-        hits=[("pop", .2), ("whoosh", 1.0), ("pop", 2.3), ("pop", 2.42), ("pop", 3.8)]),
+        css="""#lt{position:absolute;left:150px;top:930px;width:780px;padding:56px 54px 40px;border-radius:24px;background:#F6F1E7;box-sizing:border-box;
+ box-shadow:0 60px 120px -40px rgba(0,0,0,.65);font-family:'Playfair Display',serif;font-style:italic;color:#2B2118;transform:rotate(-2deg)}
+#lt .hd{font-size:60px;font-weight:700;margin-bottom:24px}
+.w{display:flex;align-items:center;gap:24px;height:92px;font-size:44px;font-weight:600;white-space:nowrap}
+.w span{flex:none;width:56px;height:56px;border-radius:14px;border:5px solid #2B2118;position:relative;box-sizing:border-box}
+.w b{position:absolute;inset:-5px;border-radius:14px;background:#E8B84A;display:grid;place-items:center;font-style:normal;font-size:38px;font-weight:900}""",
+        html='<div id="lt"><div class="hd">Querido Pai Natal,</div>' + "".join(
+            f'<div class="w"><span><b>✓</b></span>{w}</div>' for w in
+            ["Ser encontrada no Google", "Faturas sem copiar dados", "Stock sempre certo", "Vender com a loja fechada"]) + '</div>',
+        js="""tl.fromTo("#lt", { y: 400, opacity: 0, rotate: 4 }, { y: 0, opacity: 1, rotate: -2, duration: .5, ease: "back.out(1.6)" }, .2);
+tl.fromTo(".w b", { scale: 0, rotate: -30 }, { scale: 1, rotate: 0, duration: .3, stagger: .4, ease: "back.out(3)" }, .9);""",
+        hits=[("whoosh", .2), ("click", .9), ("click", 1.3), ("click", 1.7), ("click", 2.1), ("pop", 3.8)]),
 }
 
 
