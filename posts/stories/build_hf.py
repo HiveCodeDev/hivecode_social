@@ -304,6 +304,62 @@ tl.fromTo("#sd .p", { scale: .85 }, { scale: 1, duration: .35, stagger: .12, eas
 }
 
 
+def _campanha(day):
+    """Mega campaign countdown story for 7–25/12 (campaign open until 25/12). Urgency rises in four phases."""
+    n = 25 - day
+    arrow = ("Envie-nos mensagem pelo perfil", 3.8)
+    if day <= 13:  # calm: the day counter flips down from n+3 to n
+        return dict(
+            theme="natalnoite", title=[("Mega campanha até 25 de dezembro.", 112, {"25", "dezembro."}, 0, BODY)],
+            arrow=(*arrow, "background:#F2C14E;color:#0E1A33"),
+            css="""#fal{position:absolute;left:0;right:0;top:930px;text-align:center;font-size:64px;font-weight:700;color:#c9d3e6}
+#ctr{position:absolute;left:0;right:0;top:1010px;text-align:center;font-size:440px;font-weight:900;color:#F2C14E;letter-spacing:-.06em;line-height:1;font-variant-numeric:tabular-nums}
+#dias{position:absolute;left:0;right:0;top:1470px;text-align:center;font-size:90px;font-weight:800;color:#F6F1E7;letter-spacing:.06em}""",
+            html=f'<div id="fal">Faltam</div><div id="ctr">{n + 3}</div><div id="dias">DIAS</div>',
+            js=f"""const C = {{ v: {n + 3} }};
+tl.fromTo(C, {{ v: {n + 3} }}, {{ v: {n}, duration: 1.4, ease: "power2.in", onUpdate: () => {{ document.querySelector("#ctr").textContent = Math.round(C.v); }} }}, .2);
+tl.fromTo("#ctr", {{ scale: 1 }}, {{ scale: 1.15, duration: .15, yoyo: true, repeat: 1, ease: "power2.out" }}, 1.6);
+tl.fromTo("#dias", {{ y: 40, opacity: 0 }}, {{ y: 0, opacity: 1, duration: .4, ease: "back.out(2.4)" }}, 1.7);""",
+            hits=[("click", .2 + 1.4 / 3 * i) for i in range(4)] + [("thump", 1.6), ("pop", 3.8)])
+    if day <= 20:  # a bar drains from yesterday's level to today's
+        w0, w1 = round(100 * (n + 1) / 18), round(100 * n / 18)
+        return dict(
+            theme="natalverde", title=[(f"Só faltam {n} dias.", 140, {str(n), "dias."}, 0, BODY)],
+            arrow=(*arrow, "background:#E8B84A;color:#0F3A2C"),
+            css="""#bar{position:absolute;left:170px;top:1000px;width:740px;height:120px;border-radius:60px;border:8px solid #F5EEDD;padding:12px;box-sizing:border-box}
+#fill{height:100%;border-radius:40px;background:#E8B84A;transform-origin:0 50%}
+#lb{position:absolute;left:170px;right:170px;top:1160px;display:flex;justify-content:space-between;font-size:40px;font-weight:700;color:#cfe0d4}
+#tx{position:absolute;left:150px;right:150px;top:1290px;text-align:center;font-size:54px;font-weight:700;line-height:1.25;color:#F5EEDD}""",
+            html='<div id="bar"><div id="fill"></div></div><div id="lb"><span>Hoje</span><span>25 dez.</span></div>'
+                 '<div id="tx">Condições especiais em sites e programas à medida até 25/12.</div>',
+            js=f"""tl.fromTo("#bar", {{ scale: .6, opacity: 0 }}, {{ scale: 1, opacity: 1, duration: .5, ease: "back.out(1.8)" }}, .2);
+tl.fromTo("#fill", {{ scaleX: {w0 / 100} }}, {{ scaleX: {w1 / 100}, duration: 1.2, ease: "power3.inOut" }}, .8);
+tl.fromTo("#tx", {{ y: 40, opacity: 0 }}, {{ y: 0, opacity: 1, duration: .5, ease: "power2.out" }}, 2.0);""",
+            hits=[("pop", .2), ("whoosh", .8), ("pop", 3.8)])
+    # last days: a ticking clock; red takes over
+    title, sub = {24: ("Termina amanhã.", "Último dia para aproveitar: 25 de dezembro."),
+                  25: ("Último dia.", "A mega campanha termina hoje.")}.get(day, (f"Últimos {n} dias.", "A campanha está quase a terminar."))
+    return dict(
+        theme="natalnoite", title=[(title, 160, {title.split()[-1]}, 0, BODY)],
+        arrow=(*arrow, "background:#C41E3A;color:#fff"),
+        css="""#ck{position:absolute;left:340px;top:930px;width:400px;height:400px;border-radius:50%;border:16px solid #ff5a6e;box-sizing:border-box}
+#ck i{position:absolute;left:50%;bottom:50%;width:14px;margin-left:-7px;border-radius:7px;background:#F6F1E7;transform-origin:50% 100%}
+#hh{height:110px}#mm{height:150px;background:#ff5a6e!important}
+#ck b{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px;border-radius:50%;background:#F6F1E7}
+#rg{position:absolute;left:340px;top:930px;width:400px;height:400px;border-radius:50%;border:10px solid #ff5a6e;box-sizing:border-box}
+#tx{position:absolute;left:150px;right:150px;top:1400px;text-align:center;text-wrap:balance;font-size:56px;font-weight:700;line-height:1.25;color:#F6F1E7}""",
+        html='<span id="rg"></span><div id="ck"><i id="hh"></i><i id="mm"></i><b></b></div>' f'<div id="tx">{sub}</div>',
+        js="""tl.fromTo("#ck", { scale: 0 }, { scale: 1, duration: .5, ease: "back.out(2)" }, .2);
+tl.fromTo("#mm", { rotate: 0 }, { rotate: 330, duration: 2.4, ease: "steps(11)" }, .6);
+tl.fromTo("#hh", { rotate: 200 }, { rotate: 228, duration: 2.4, ease: "none" }, .6);
+tl.fromTo("#rg", { scale: 1, opacity: .9 }, { scale: 1.6, opacity: 0, duration: .8, ease: "power2.out", repeat: 2 }, .7);
+tl.fromTo("#tx", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: "power2.out" }, 2.2);""",
+        hits=[("pop", .2)] + [("click", .6 + 2.4 / 11 * i) for i in range(12)] + [("pop", 3.8)])
+
+
+STORIES.update({f"2026-12-{d:02d}-campanha": _campanha(d) for d in range(7, 26)})
+
+
 def main(names):
     for name in names or STORIES:
         s = STORIES[name]
