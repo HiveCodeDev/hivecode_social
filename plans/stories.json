@@ -1024,5 +1024,38 @@
     "media_id": null,
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-25-campanha/story.mp4",
     "approved_at": "2026-12-07"
+  },
+  {
+    "id": "story-2026-12-15-saiu",
+    "date": "2026-12-15",
+    "time": "15:30",
+    "theme": "Saiu hoje: O ChatGPT recomenda a sua empresa? (story animada)",
+    "type": "story",
+    "status": "approved",
+    "media_id": null,
+    "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-15-saiu/story.mp4",
+    "approved_at": "2026-12-07"
+  },
+  {
+    "id": "story-2026-12-17-saiu",
+    "date": "2026-12-17",
+    "time": "15:30",
+    "theme": "Saiu hoje: Inventário de 31 de dezembro (story animada)",
+    "type": "story",
+    "status": "approved",
+    "media_id": null,
+    "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-17-saiu/story.mp4",
+    "approved_at": "2026-12-07"
+  },
+  {
+    "id": "story-2026-12-19-saiu",
+    "date": "2026-12-19",
+    "time": "15:30",
+    "theme": "Saiu hoje: Últimos dias da mega campanha (story animada)",
+    "type": "story",
+    "status": "approved",
+    "media_id": null,
+    "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-19-saiu/story.mp4",
+    "approved_at": "2026-12-07"
   }
 ]

@@ -359,6 +359,55 @@ tl.fromTo("#tx", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: 
 
 STORIES.update({f"2026-12-{d:02d}-campanha": _campanha(d) for d in range(7, 26)})
 
+STORIES.update({
+    # 15/12 "saiu hoje": the question bubble, three answers pop in, "o seu site?" stays dashed.
+    "2026-12-15-saiu": dict(
+        theme="neve", title=[("O ChatGPT recomenda a sua empresa?", 124, {"sua", "empresa?"}, 0, BODY)],
+        arrow=("Veja o reel no perfil", 3.8, "background:#10233F;color:#fff"),
+        css="""#cb{position:absolute;left:170px;top:930px;width:740px;padding:30px;border-radius:40px;background:#fff;box-shadow:0 50px 100px -40px rgba(16,35,63,.45)}
+.a{display:flex;align-items:center;gap:22px;margin-top:18px;padding:20px 26px;border-radius:24px;background:#eef3f8;color:#10233F;font-size:40px;font-weight:800}
+.a:first-child{margin-top:0}.a b{margin-left:auto;color:#1f8a4c}
+#ys{border:5px dashed #9aa9bd;background:#f6f8fb;color:#6c7f9c}#ys b{color:#C41E3A}""",
+        html='<div id="cb">' + "".join(f'<div class="a">{n}<b>✓</b></div>' for n in ["Empresa A", "Empresa B", "Empresa C"])
+             + '<div class="a" id="ys">O seu site?<b>✕</b></div></div>',
+        js="""tl.fromTo("#cb", { y: 400, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: "back.out(1.6)" }, .2);
+tl.fromTo(".a", { x: -300, opacity: 0 }, { x: 0, opacity: 1, duration: .35, stagger: .35, ease: "back.out(1.8)" }, .7);
+tl.fromTo("#ys", { x: 0 }, { x: 12, duration: .05, yoyo: true, repeat: 5, ease: "none", immediateRender: false }, 2.2);""",
+        hits=[("whoosh", .2), ("pop", .7), ("pop", 1.05), ("pop", 1.4), ("thump", 2.2), ("pop", 3.8)]),
+
+    # 17/12 "saiu hoje": the stock number ticks and an "Inventário pronto" stamp lands.
+    "2026-12-17-saiu": dict(
+        theme="natalnoite", title=[("Inventário de 31 de dezembro.", 124, {"Inventário"}, 0, BODY)],
+        arrow=("Veja o reel no perfil", 3.8, "background:#F2C14E;color:#0E1A33"),
+        css="""#cn{position:absolute;left:240px;top:960px;width:600px;padding:40px 0 46px;border-radius:40px;background:#16244a;border:4px solid #3a4a70;color:#F6F1E7;text-align:center}
+#cn small{display:block;font-size:30px;font-weight:700;letter-spacing:.16em;color:#c9d3e6}
+#cn b{display:block;font-size:200px;line-height:1;margin-top:10px;color:#F2C14E;font-variant-numeric:tabular-nums}
+#ok{position:absolute;left:230px;top:1360px;padding:22px 40px;border-radius:20px;border:8px solid #7ee0a0;background:#0E1A33;color:#7ee0a0;font-size:58px;font-weight:900;white-space:nowrap}""",
+        html='<div id="cn"><small>STOCK EM TEMPO REAL</small><b id="nm">64</b></div><span id="ok">Inventário pronto ✓</span>',
+        js="""tl.fromTo("#cn", { scale: .5, opacity: 0 }, { scale: 1, opacity: 1, duration: .5, ease: "back.out(2)" }, .2);
+const N = { v: 64 };
+tl.fromTo(N, { v: 64 }, { v: 76, duration: 1.2, ease: "power2.in", onUpdate: () => { document.querySelector("#nm").textContent = Math.round(N.v); } }, .5);
+tl.fromTo("#ok", { scale: 2.2, rotate: -20, opacity: 0 }, { scale: 1, rotate: -5, opacity: 1, duration: .25, ease: "power4.in" }, 2.0);""",
+        hits=[("pop", .2)] + [("click", .5 + .1 * i) for i in range(12)] + [("thump", 2.25), ("pop", 3.8)]),
+
+    # 19/12 "saiu hoje": the gift tag swings and flips to 6 days.
+    "2026-12-19-saiu": dict(
+        theme="kraft", title=[("Últimos dias da mega campanha.", 124, {"Últimos", "dias"}, 0, BODY)],
+        arrow=("Veja o reel no perfil", 3.8, "background:#8E1F35;color:#fff"),
+        css="""#tag{position:absolute;left:290px;top:960px;width:500px;height:520px;border-radius:40px 40px 50px 50px;background:#FBF3E4;text-align:center;
+ box-shadow:0 50px 100px -40px rgba(43,27,18,.55);transform-origin:50% -120px}
+#tag:after{content:"";position:absolute;left:246px;top:-80px;width:8px;height:110px;background:#8E1F35}
+#tag small{position:absolute;left:0;right:0;top:70px;font-size:48px;font-weight:700;color:#2B1B12}
+#tag b{position:absolute;left:0;right:0;top:130px;font-size:250px;font-weight:900;line-height:1;color:#8E1F35;font-variant-numeric:tabular-nums}
+#tag em{position:absolute;left:0;right:0;top:400px;font-style:normal;font-size:64px;font-weight:800;letter-spacing:.08em;color:#2B1B12}""",
+        html='<div id="tag"><small>Faltam</small><b id="nd">9</b><em>DIAS</em></div>',
+        js="""tl.fromTo("#tag", { rotate: -12 }, { rotate: 12, duration: .5, yoyo: true, repeat: 11, ease: "sine.inOut" }, 0);
+const D = { v: 9 };
+tl.fromTo(D, { v: 9 }, { v: 6, duration: 1.2, ease: "power2.in", onUpdate: () => { document.querySelector("#nd").textContent = Math.round(D.v); } }, .4);
+tl.fromTo("#nd", { scale: 1 }, { scale: 1.2, duration: .15, yoyo: true, repeat: 1, ease: "power2.out" }, 1.6);""",
+        hits=[("click", .4), ("click", .8), ("click", 1.2), ("thump", 1.6), ("pop", 3.8)]),
+})
+
 
 def main(names):
     for name in names or STORIES:

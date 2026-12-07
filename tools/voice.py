@@ -23,6 +23,7 @@ SPOKEN = [
     ("Black Friday", "Bléc Fráidei"),
     ("Black Month", "Bléc Mânf"),
     ("SEO", "ésse é ó"),
+    ("ChatGPT", "Tchat Djí Pí Tí"),
 ]
 MERGE = [
     (["Haive", "Code", "ponto", "pê", "tê", "barra", "bízness"], "hivecode.pt/business"),
@@ -35,6 +36,7 @@ MERGE = [
     (["Fráidei"], "Friday"),
     (["Mânf"], "Month"),
     (["ésse", "é", "ó"], "SEO"),
+    (["Tchat", "Djí", "Pí", "Tí"], "ChatGPT"),
 ]
 
 
