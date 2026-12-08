@@ -615,10 +615,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 8 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18105586649421404",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-08/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4047760776441098080",
+    "published_at": "2026-12-08T17:25:37.975Z"
   },
   {
     "id": "story-advento-09",
