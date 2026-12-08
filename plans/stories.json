@@ -602,10 +602,12 @@
     "time": "15:30",
     "theme": "Saiu hoje: 5 coisas antes do Natal (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18158002876543914",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-08-saiu/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4047702499551422777",
+    "published_at": "2026-12-08T15:29:53.292Z"
   },
   {
     "id": "story-advento-08",
