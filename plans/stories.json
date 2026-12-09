@@ -628,10 +628,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 9 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18122168995805019",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-09/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4048485648495004836",
+    "published_at": "2026-12-09T17:25:51.547Z"
   },
   {
     "id": "story-2026-12-10-saiu",
