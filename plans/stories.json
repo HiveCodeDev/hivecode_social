@@ -654,10 +654,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 10 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18100075598697926",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-10/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4049211449221441853",
+    "published_at": "2026-12-10T17:27:53.759Z"
   },
   {
     "id": "story-advento-11",
