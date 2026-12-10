@@ -641,10 +641,12 @@
     "time": "15:30",
     "theme": "Saiu hoje: Dezembro, num só lugar (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "17984239752132659",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-10-saiu/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4049150653505655239",
+    "published_at": "2026-12-10T15:27:07.192Z"
   },
   {
     "id": "story-advento-10",
