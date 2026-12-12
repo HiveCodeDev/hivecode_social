@@ -693,10 +693,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 12 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18132429430911658",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-12/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4050661955598838356",
+    "published_at": "2026-12-12T17:29:46.463Z"
   },
   {
     "id": "story-advento-13",
