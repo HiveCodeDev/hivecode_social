@@ -680,10 +680,12 @@
     "time": "15:30",
     "theme": "Saiu hoje: Carta ao Pai Natal (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "17976323487188484",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-12-saiu/story.mp4",
-    "approved_at": "2026-12-07"
+    "approved_at": "2026-12-07",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4050600828959108120",
+    "published_at": "2026-12-12T15:28:16.647Z"
   },
   {
     "id": "story-advento-12",
