@@ -916,10 +916,12 @@
     "time": "12:00",
     "theme": "Mega campanha até 25/12: contagem decrescente, Faltam 12 dias (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18104853857391986",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-13-campanha/story.mp4",
-    "approved_at": "2026-12-07"
+    "approved_at": "2026-12-07",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4051220094459825735",
+    "published_at": "2026-12-13T11:58:39.073Z"
   },
   {
     "id": "story-2026-12-14-campanha",
