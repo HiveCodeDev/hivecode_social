@@ -732,10 +732,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 15 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18092247650533438",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-15/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4052836089801488184",
+    "published_at": "2026-12-15T17:29:26.924Z"
   },
   {
     "id": "story-advento-16",
