@@ -1069,10 +1069,12 @@
     "time": "15:30",
     "theme": "Saiu hoje: O ChatGPT recomenda a sua empresa? (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18136875919683020",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-15-saiu/story.mp4",
-    "approved_at": "2026-12-07"
+    "approved_at": "2026-12-07",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4052775104768348972",
+    "published_at": "2026-12-15T15:28:18.589Z"
   },
   {
     "id": "story-2026-12-17-saiu",
