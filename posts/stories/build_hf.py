@@ -401,6 +401,53 @@ const D = { v: 9 };
 tl.fromTo(D, { v: 9 }, { v: 6, duration: 1.2, ease: "power2.in", onUpdate: () => { document.querySelector("#nd").textContent = Math.round(D.v); } }, .4);
 tl.fromTo("#nd", { scale: 1 }, { scale: 1.2, duration: .15, yoyo: true, repeat: 1, ease: "power2.out" }, 1.6);""",
         hits=[("click", .4), ("click", .8), ("click", 1.2), ("thump", 1.6), ("pop", 3.8)]),
+
+    # 22/12 "saiu hoje": a "Fechado" sign swings on the door while the phone beside it pings a new order.
+    "2026-12-22-saiu": dict(
+        theme="natalverde", title=[("A loja fecha. O site não.", 140, {"site", "não."}, 0, BODY)],
+        arrow=("Veja o reel no perfil", 3.8, "background:#E8B84A;color:#0F3A2C"),
+        css="""#dr{position:absolute;left:150px;top:900px;width:420px;height:600px;border-radius:210px 210px 16px 16px;background:#6B3E26;box-shadow:inset 0 0 0 18px #4f2c1b}
+#sg{position:absolute;left:50px;top:200px;width:320px;padding:26px 0;border-radius:16px;background:#FBF6EA;color:#8E1F35;text-align:center;font-size:58px;font-weight:900;
+ line-height:1;transform-origin:50% -60px}
+#sg small{display:block;margin-top:12px;font-size:30px;font-weight:700;color:#2B1B12}
+#pn{position:absolute;left:620px;top:960px;width:300px;height:540px;border-radius:48px;background:linear-gradient(160deg,#1e5a45,#0f3a2c);border:10px solid #2a313d;overflow:hidden}
+#nt{position:absolute;left:14px;right:14px;top:40px;padding:20px 18px;border-radius:22px;background:#FBF6EA;color:#0F3A2C;font-size:26px;font-weight:700;line-height:1.25}
+#nt b{display:block;font-size:30px;font-weight:900}""",
+        html='<div id="dr"><div id="sg">FECHADO<small>até 2 de janeiro</small></div></div>'
+             '<div id="pn"><div id="nt"><b>Nova encomenda ✓</b>Pago online · 23:14</div></div>',
+        js="""tl.fromTo("#sg", { rotate: -10 }, { rotate: 10, duration: .55, yoyo: true, repeat: 11, ease: "sine.inOut" }, 0);
+tl.fromTo("#nt", { y: -160, opacity: 0 }, { y: 0, opacity: 1, duration: .35, ease: "back.out(2)" }, 1.2);
+tl.fromTo("#pn", { x: 0 }, { x: 8, duration: .05, yoyo: true, repeat: 7, immediateRender: false }, 1.2);""",
+        hits=[("pop", 1.2), ("click", 1.25), ("click", 1.45), ("pop", 3.8)]),
+
+    # 24/12 "saiu hoje": the hexagon tree lights up, logo as the star.
+    "2026-12-24-saiu": dict(
+        theme="natal", title=[("Boas Festas!", 170, {"Boas", "Festas!"}, 0, BODY)],
+        arrow=("Veja o reel no perfil", 3.8, "background:#C41E3A;color:#fff"),
+        css="""#tr .hx{position:absolute;width:130px;height:148px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:#cfc6b4}
+#tr img{position:absolute;left:460px;top:830px;width:160px;height:160px}""",
+        html='<div id="tr">' + "".join(
+            f'<i class="hx" data-c="{["#C41E3A", "#F2B233", "#0F7B4F", "#2C6FD1"][n % 4]}" style="left:{540 - k * 69 + c * 138:.0f}px;top:{990 + r * 116}px"></i>'
+            for n, (r, k, c) in enumerate((r, k, c) for r, k in enumerate([1, 2, 3, 4]) for c in range(k))) + '<img src="assets/logo_mark.svg" alt=""></div>',
+        js="""document.querySelectorAll("#tr .hx").forEach((h, i) => tl.fromTo(h, { backgroundColor: "#cfc6b4", scale: .8 }, { backgroundColor: h.dataset.c, scale: 1, duration: .22, ease: "back.out(3)" }, .4 + i * .12));
+tl.fromTo("#tr img", { scale: 0, rotate: -120 }, { scale: 1, rotate: 0, duration: .45, ease: "back.out(2.4)" }, 1.7);""",
+        hits=[("click", .4 + .12 * i) for i in range(10)] + [("pop", 1.7), ("pop", 3.8)]),
+
+    # 26/12 "saiu hoje": a gift tag "Posso trocar?" swings, then a "Trocas: até 15/1 ✓" stamp lands.
+    "2026-12-26-saiu": dict(
+        theme="natalnoite", title=[("Presente para trocar?", 140, {"trocar?"}, 0, BODY)],
+        arrow=("Veja o reel no perfil", 3.8, "background:#F2C14E;color:#0E1A33"),
+        css="""#gb{position:absolute;left:330px;top:1020px;width:420px;height:360px;border-radius:24px;background:#ff5a6e}
+#gb:before{content:"";position:absolute;left:185px;top:0;width:50px;height:100%;background:#F2C14E}
+#gl{position:absolute;left:-20px;top:-80px;width:460px;height:100px;border-radius:20px;background:#e0485c}
+#gl:before{content:"";position:absolute;left:205px;top:0;width:50px;height:100%;background:#F2C14E}
+#gt{position:absolute;left:280px;top:-40px;padding:18px 28px;border-radius:14px;background:#F6F1E7;color:#0E1A33;font-size:42px;font-weight:900;white-space:nowrap;transform-origin:0 0}
+#ok{position:absolute;left:220px;top:1440px;padding:22px 40px;border-radius:20px;border:8px solid #7ee0a0;background:#0E1A33;color:#7ee0a0;font-size:54px;font-weight:900;white-space:nowrap}""",
+        html='<div id="gb"><div id="gl"><span id="gt">Posso trocar?</span></div></div><span id="ok">Página de trocas ✓</span>',
+        js="""tl.fromTo("#gt", { rotate: -14 }, { rotate: 6, duration: .5, yoyo: true, repeat: 11, ease: "sine.inOut" }, 0);
+tl.fromTo("#gb", { y: 400, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: "back.out(1.6)" }, .2);
+tl.fromTo("#ok", { scale: 2.2, rotate: -20, opacity: 0 }, { scale: 1, rotate: -5, opacity: 1, duration: .25, ease: "power4.in" }, 2.0);""",
+        hits=[("whoosh", .2), ("thump", 2.25), ("pop", 3.8)]),
 })
 
 

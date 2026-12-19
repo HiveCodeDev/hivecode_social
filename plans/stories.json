@@ -1115,5 +1115,38 @@
     "media_id": null,
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-19-saiu/story.mp4",
     "approved_at": "2026-12-07"
+  },
+  {
+    "id": "story-2026-12-22-saiu",
+    "date": "2026-12-22",
+    "time": "15:30",
+    "theme": "Saiu hoje: o site fica aberto nas férias (story animada)",
+    "type": "story",
+    "status": "approved",
+    "media_id": null,
+    "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-22-saiu/story.mp4",
+    "approved_at": "2026-12-19"
+  },
+  {
+    "id": "story-2026-12-24-saiu",
+    "date": "2026-12-24",
+    "time": "15:30",
+    "theme": "Saiu hoje: Boas Festas (story animada)",
+    "type": "story",
+    "status": "approved",
+    "media_id": null,
+    "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-24-saiu/story.mp4",
+    "approved_at": "2026-12-19"
+  },
+  {
+    "id": "story-2026-12-26-saiu",
+    "date": "2026-12-26",
+    "time": "15:30",
+    "theme": "Saiu hoje: trocas de Natal (story animada)",
+    "type": "story",
+    "status": "approved",
+    "media_id": null,
+    "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-26-saiu/story.mp4",
+    "approved_at": "2026-12-19"
   }
 ]
