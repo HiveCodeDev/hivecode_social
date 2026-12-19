@@ -1111,10 +1111,12 @@
     "time": "15:30",
     "theme": "Saiu hoje: Últimos dias da mega campanha (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18106245686065433",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-19-saiu/story.mp4",
-    "approved_at": "2026-12-07"
+    "approved_at": "2026-12-07",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4055674579534231276",
+    "published_at": "2026-12-19T15:29:00.145Z"
   },
   {
     "id": "story-2026-12-22-saiu",
