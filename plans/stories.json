@@ -784,10 +784,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 19 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18292089757293284",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-19/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4055735431150962674",
+    "published_at": "2026-12-19T17:29:54.008Z"
   },
   {
     "id": "story-advento-20",
