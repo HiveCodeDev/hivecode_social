@@ -1036,10 +1036,12 @@
     "time": "12:00",
     "theme": "Mega campanha até 25/12: contagem decrescente, Últimos 4 dias (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "17927588364459573",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-21-campanha/story.mp4",
-    "approved_at": "2026-12-07"
+    "approved_at": "2026-12-07",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4057018030857981208",
+    "published_at": "2026-12-21T11:58:15.156Z"
   },
   {
     "id": "story-2026-12-22-campanha",
