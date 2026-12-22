@@ -1136,10 +1136,12 @@
     "time": "15:30",
     "theme": "Saiu hoje: o site fica aberto nas férias (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18077875325787668",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-22-saiu/story.mp4",
-    "approved_at": "2026-12-19"
+    "approved_at": "2026-12-19",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4057847434534026827",
+    "published_at": "2026-12-22T15:26:04.420Z"
   },
   {
     "id": "story-2026-12-24-saiu",
