@@ -836,10 +836,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 23 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18032880977937846",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-23/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4058632998563052409",
+    "published_at": "2026-12-23T17:26:51.595Z"
   },
   {
     "id": "story-advento-24",
