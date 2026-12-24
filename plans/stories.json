@@ -1157,10 +1157,12 @@
     "time": "15:30",
     "theme": "Saiu hoje: Boas Festas (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "17997101784108790",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-24-saiu/story.mp4",
-    "approved_at": "2026-12-19"
+    "approved_at": "2026-12-19",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4059297227161898150",
+    "published_at": "2026-12-24T15:26:31.607Z"
   },
   {
     "id": "story-2026-12-26-saiu",
