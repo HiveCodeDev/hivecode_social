@@ -849,10 +849,12 @@
     "time": "17:30",
     "theme": "Calendário do advento: porta 24 (story animada, árvore HiveCode)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "18425979250081134",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/advento-24/story.mp4",
-    "approved_at": "2026-11-24"
+    "approved_at": "2026-11-24",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4059357978707723014",
+    "published_at": "2026-12-24T17:27:13.641Z"
   },
   {
     "id": "story-2026-12-07-campanha",
