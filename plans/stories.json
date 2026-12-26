@@ -1174,9 +1174,11 @@
     "time": "15:30",
     "theme": "Saiu hoje: trocas de Natal (story animada)",
     "type": "story",
-    "status": "approved",
-    "media_id": null,
+    "status": "published",
+    "media_id": "17922667911264447",
     "video_url": "https://hivecodedev.github.io/hivecode_social/posts/stories/2026-12-26-saiu/story.mp4",
-    "approved_at": "2026-12-19"
+    "approved_at": "2026-12-19",
+    "permalink": "https://www.instagram.com/stories/hivec0de/4060746412810577428",
+    "published_at": "2026-12-26T15:25:46.646Z"
   }
 ]
